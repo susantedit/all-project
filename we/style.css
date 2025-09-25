@@ -1,0 +1,350 @@
+/* General Styles */
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+}
+
+body {
+    overflow-x: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Hero Header */
+.hero-header {
+    width: 100%;
+    height: 100%;
+    min-height: 100vh;
+    background: #222;
+}
+
+/* Wrapper */
+.wrapper {
+    width: 1280px;
+    max-width: 95%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navbar */
+header {
+    padding: 40px 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Logo */
+.logo {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo i {
+    height: 45px;
+    width: 45px;
+    background-color: #007ced;
+    border-radius: 50%;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.5rem;
+    padding: 10px;
+    margin-right: 5px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.logo .logo-text {
+    font-size: 24px;
+    font-weight: 500;
+    color: #fff;
+}
+
+/* Navbar Toggle Button for Mobile */
+nav .togglebtn {
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 45px;
+    right: 3%;
+    z-index: 5;
+    cursor: pointer;
+    display: none;
+}
+
+nav .togglebtn span {
+    display: block;
+    background-color: #007ced;
+    margin: 5px 0;
+    width: 100%;
+    height: 3px;
+    transition: 0.3s;
+    transition-property: transform, opacity;
+}
+
+/* Navbar Links */
+nav .navlinks {
+    list-style-type: none;
+    display: flex; /* Changed to flex */
+    align-items: center; /* Ensure alignment of items */
+}
+
+nav .navlinks li {
+    display: inline-block;
+    position: relative;
+}
+
+nav .navlinks li a {
+    color: #e5e5e5;
+    margin-right: 2.5rem;
+    padding: 10px 0; /* Added padding for better spacing */
+    position: relative;
+}
+
+/* Hover Underline Effect */
+nav .navlinks li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #007ced;
+    bottom: 0;
+    left: 50%;
+    transition: 0.3s ease;
+    transform: translateX(-50%);
+}
+
+nav .navlinks li a:hover::after {
+    width: 100%; /* Expands the underline to full width on hover */
+}
+
+/* Hero Section */
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 4rem;
+    flex-wrap: wrap;
+}
+
+/* Hero Picture */
+.container .hero-pic {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 15px solid #444;
+    box-shadow: 5px 7px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Image Zoom Effect */
+.hero-pic img {
+    height: 100%;
+    width: 100%;
+    transition: 0.5s;
+}
+
+.hero-pic img:hover {
+    transform: scale(1.2);
+}
+
+/* Hero Text */
+.hero-text {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-text h5 {
+    color: #e5e5e5;
+    font-size: 14px;
+}
+
+.hero-text h5 span {
+    color: #007ced;
+    font-size: 16px;
+}
+
+.hero-text h1 {
+    color: #007ced;
+    font-size: 3rem;
+}
+
+.hero-text p {
+    color: #e5e5e5;
+}
+
+.btn-group {
+    margin: 45px 0;
+}
+
+.btn-group .btn {
+    border-color: #d5d5d5;
+    color: #fff;
+    background-color: #333;
+    padding: 12px 25px;
+    margin: 5px 0;
+    margin-right: 7px;
+    border-radius: 30px;
+    border: 2px solid #e5e5e5;
+    box-shadow: 0 10px 10px -8px rgb(0 0 0 / 78%);
+}
+
+.btn.active {
+    border-color: #007ced;
+}
+
+/* Social Icons */
+.hero-text .social i {
+    color: #e5e5e5;
+    font-size: 18px;
+    margin-right: 10px;
+    transition: 0.5s;
+}
+
+.hero-text .social i:hover {
+    color: #007ced;
+    transform: rotate(360deg);
+}
+
+/* Scroll Animation - Fade In */
+.fade-in {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Mobile / Tablet Adjustments */
+@media (max-width: 930px) {
+    /* Navbar Toggle */
+    nav .togglebtn {
+        display: block;
+    }
+
+    /* Navbar Links */
+    nav .navlinks {
+        display: none;
+        position: absolute;
+        top: 110px;
+        right: -100%;
+        bottom: 0;
+        width: 60%;
+        background-color: #222;
+        z-index: 3;
+        padding: 25px 0;
+        transition: 0.5s;
+    }
+
+    nav .navlinks.open {
+        right: 0;
+    }
+
+    /* Navbar List Items */
+    nav .navlinks li {
+        display: block;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    nav .navlinks li a {
+        color: #e5e5e5;
+        padding: 10px;
+    }
+
+    /* Hero Image */
+    .container .hero-pic {
+        width: 250px;
+        height: 250px;
+        margin-bottom: 20px;
+    }
+
+    /* Hero Text */
+    .container .hero-text {
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Container */
+    .container {
+        flex-direction: column;
+        padding-top: 2rem;
+        align-items: center;
+    }
+
+    /* Hero Image */
+    .container .hero-pic {
+        width: 200px;
+        height: 200px;
+    }
+
+    /* Hero Text */
+    .hero-text {
+        padding: 40px 0;
+    }
+
+    /* Button Group */
+    .btn-group {
+        margin: 25px 0;
+    }
+
+    /* Social Icons */
+    .hero-text .social {
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .hero-text .social i {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Hero Image */
+    .container .hero-pic {
+        width: 180px;
+        height: 180px;
+    }
+
+    /* Hero Text */
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .hero-text p {
+        font-size: 13px;
+    }
+
+    .btn-group .btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    /* Social Icons */
+    .hero-text .social i {
+        font-size: 20px;
+    }
+}

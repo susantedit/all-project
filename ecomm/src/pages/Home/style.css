@@ -1,0 +1,114 @@
+.homeProducts {
+    padding: 25px 0px;
+
+}
+
+.filterTab li {
+    margin-left: 20px;
+}
+
+.filterTab li a {
+    color: #000;
+    text-decoration: none;
+    font-size: 20px;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.filterTab li:hover a {
+    color: #3bb77e;
+    transform: translateY(-10px);
+
+}
+
+.homeProducts .productRow {
+    display: flex;
+    padding: 30px 0px;
+    margin: 0px -15px;
+    flex-wrap: wrap;
+
+}
+
+.homeProducts .productRow .item {
+    width: 20%;
+
+
+    padding: 15px 15px;
+}
+
+.homeProductsRow2 .prodSlider .item {
+    padding: 15px 5px;
+    padding-right: 25px;
+}
+
+.homeProductsRow2 .prodSlider .slick-current .productThumb {
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+}
+
+.topProductsSection {
+    padding: 30px 0px;
+}
+
+.newsLetterSection {
+    width: 100%;
+    height: auto;
+
+}
+
+.newsLetterSection .box {
+    background: url("../../assests/images/banner-10.png");
+    width: 100%;
+    height: auto;
+    border-radius: 30px;
+    padding: 60px 80px;
+    overflow: hidden;
+
+}
+
+.newsLetterSection .box .info {
+    width: 55%;
+}
+
+.newsLetterSection .box .info h2 {
+
+    font-size: 60px;
+    font-weight: 600;
+    line-height: 70px;
+    opacity: 0.8;
+
+}
+
+.newsLetterSection .box .info p {
+
+    font-size: 24px;
+    opacity: 0.8;
+    font-weight: 500;
+    line-height: 50px;
+}
+
+.newsLetterSection .box .info .bbrand {
+
+    font-size: 32px;
+    opacity: 0.8;
+    font-weight: 600;
+    color: red;
+    line-height: 50px;
+}
+
+.newsLetterSection .box .img {
+    width: 45%;
+}
+
+.newsLetterSection .box .img img {
+    position: relative;
+    top: 60px;
+}
+
+.newsLetterSection .box .newsLetterBanner {
+    position: relative;
+    left: 0px;
+    bottom: inherit;
+
+}

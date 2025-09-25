@@ -1,0 +1,9 @@
+flask
+opencv-python
+eel
+playsound
+pyaudio
+pyautogui
+pywhatkit
+pvporcupine==1.9.5
+speechrecognition

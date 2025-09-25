@@ -1,0 +1,29 @@
+
+import './App.css';
+
+function App() {
+  return (
+    <div className="App">
+      <div className="sidebar">
+       <div className="upperSide">
+             <div className="upperSideTop">
+              <img src="" alt="" className="logo"/> <span className="brand name">Chatgpt</span>
+              <button className="midBtn"><img src="" alt="" className="addBtn"/> NEW chat </button>
+              <div className="upperSideBottom">
+                <button className="query"><img src ="" alt =""/>What is fun</button>
+                <button className="query"><img src ="" alt =""/>What is coding</button>
+              </div>
+             </div>
+       </div>
+        <div className="lowerside">
+
+        </div>
+      </div>
+        <div className="main">
+
+        </div>
+    </div>
+  );
+}
+
+export default App;
